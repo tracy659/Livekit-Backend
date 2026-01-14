@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.env
+.env.*
+*.pyc
+*.log
+*.wav
+*.mp3
+node_modules/
